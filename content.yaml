@@ -81,6 +81,11 @@ items:
     url: https://github.com/janderland/fql/releases/tag/v0.2.0
 
   # wish banana releases
+  - title: "wish banana: containerized server, story intro, browser fixes"
+    tags: [release, wish banana, game, ts]
+    date: 2026-12-13
+    url: https://github.com/janderland/wishbanana/releases/tag/v2
+
   - title: "wish banana: TypeScript rewrite"
     tags: [release, wish banana, game, ts]
     date: 2026-01-19
