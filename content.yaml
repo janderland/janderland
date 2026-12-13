@@ -32,21 +32,11 @@ items:
     tags: [project, fdb, go]
     url: https://github.com/janderland/fenv
 
-  - title: "pipe.nvim"
-    subtitle: "explore and filter shell output"
-    tags: [project, nvim, lua]
-    url: https://github.com/janderland/pipe.nvim
-
   - title: "wish banana"
     subtitle: "shitty multiplayer game"
     tags: [project, game, ts]
     url: https://wishbanana.com
     source: https://github.com/janderland/wishbanana
-
-  - title: "maker"
-    subtitle: "make-based build system"
-    tags: [project, make]
-    url: https://github.com/janderland/Maker
 
   - title: "the lagoon"
     subtitle: "mod for Trespasser"
