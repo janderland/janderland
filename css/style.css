@@ -43,6 +43,13 @@ body {
   margin: 0 auto;
 }
 
+/* Posts are wider than the home page so that
+ * code blocks (~70 columns) fit without scrolling.
+ */
+body.post {
+  max-width: 40rem;
+}
+
 /* On mobile, the home page needs extra padding to center the staggered header. */
 @media (max-width: 40rem) {
   body:has(header.home) {
